@@ -113,14 +113,14 @@ Il modello scritto sui dati dell'istanza:
 
 $$
 \begin{array}{rrrrrrrrr c l}
-\min & 60x_1 & +90x_2 & +4y_{11} & +5y_{12} & +6y_{13} & +6y_{21} & +4y_{22} & +3y_{23} &  & \\
-\text{soggetto a} & 50x_1 &  & -y_{11} & -y_{12} & -y_{13} &  &  &  & \ge & 0\\
- &  & 50x_2 &  &  &  & -y_{21} & -y_{22} & -y_{23} & \ge & 0\\
- &  &  & y_{11} &  &  & +y_{21} &  &  & = & 8\\
- &  &  &  & y_{12} &  &  & +y_{22} &  & = & 25\\
- &  &  &  &  & y_{13} &  &  & +y_{23} & = & 27\\
+\min & 60x_1 & +90x_2 & +4y_{1,1} & +5y_{1,2} & +6y_{1,3} & +6y_{2,1} & +4y_{2,2} & +3y_{2,3} &  & \\
+\text{soggetto a} & 50x_1 &  & -y_{1,1} & -y_{1,2} & -y_{1,3} &  &  &  & \ge & 0\\
+ &  & 50x_2 &  &  &  & -y_{2,1} & -y_{2,2} & -y_{2,3} & \ge & 0\\
+ &  &  & y_{1,1} &  &  & +y_{2,1} &  &  & = & 8\\
+ &  &  &  & y_{1,2} &  &  & +y_{2,2} &  & = & 25\\
+ &  &  &  &  & y_{1,3} &  &  & +y_{2,3} & = & 27\\
  & x_1, & x_2 &  &  &  &  &  &  & \in & \{0, 1\}\\
- &  &  & y_{11}, & y_{12}, & y_{13}, & y_{21}, & y_{22}, & y_{23} & \ge & 0
+ &  &  & y_{1,1}, & y_{1,2}, & y_{1,3}, & y_{2,1}, & y_{2,2}, & y_{2,3} & \ge & 0
 \end{array}
 $$
 
@@ -246,9 +246,9 @@ la sede 1 ha già il costo per litro più basso.
 |---|---:|---|
 | $\mathit{UB}$ | $439$ | soluzione euristica |
 | $\mathit{LB}$ | $\frac{1581}{5}$ | certificato duale costruito a mano |
-| $z(\text{LP})$ | $325$ | rilassamento senza i bound |
-| $z(\text{LP}^+)$ | $325$ | rilassamento con i bound |
-| $z(\text{MILP})$ | $365$ | ottimo del MILP |
+| $z(\mathit{LP})$ | $325$ | rilassamento senza i bound |
+| $z(\mathit{LP}^+)$ | $325$ | rilassamento con i bound |
+| $z(\mathit{MILP})$ | $365$ | ottimo del MILP |
 
 <!-- tabella-variante: fine -->
 

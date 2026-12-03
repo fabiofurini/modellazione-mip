@@ -122,9 +122,9 @@ $n = 3$ lavori, $k = 3$ macchine:
 
 Il modello per l'istanza: obiettivo $\min\ 8y_1 + 7y_2 + 5y_3$; tre vincoli di
 assegnamento; i tre vincoli di link
-$-6x_{11} - 5x_{21} - 20x_{31} + 25y_1 \ge 0$,
-$-5x_{12} - 10x_{22} - 13x_{32} + 20y_2 \ge 0$,
-$-3x_{13} - 2x_{23} - 10x_{33} + 12y_3 \ge 0$.
+$-6x_{1,1} - 5x_{2,1} - 20x_{3,1} + 25y_1 \ge 0$,
+$-5x_{1,2} - 10x_{2,2} - 13x_{3,2} + 20y_2 \ge 0$,
+$-3x_{1,3} - 2x_{2,3} - 10x_{3,3} + 12y_3 \ge 0$.
 
 Il modello scritto sui dati dell'istanza:
 
@@ -135,13 +135,13 @@ Il modello scritto sui dati dell'istanza:
 $$
 \begin{array}{rrrrrrrrrrrrr c l}
 \min &  &  &  &  &  &  &  &  &  & 8y_1 & +7y_2 & +5y_3 &  & \\
-\text{soggetto a} & x_{11} & +x_{12} & +x_{13} &  &  &  &  &  &  &  &  &  & = & 1\\
- &  &  &  & x_{21} & +x_{22} & +x_{23} &  &  &  &  &  &  & = & 1\\
- &  &  &  &  &  &  & x_{31} & +x_{32} & +x_{33} &  &  &  & = & 1\\
- & -6x_{11} &  &  & -5x_{21} &  &  & -20x_{31} &  &  & +25y_1 &  &  & \ge & 0\\
- &  & -5x_{12} &  &  & -10x_{22} &  &  & -13x_{32} &  &  & +20y_2 &  & \ge & 0\\
- &  &  & -3x_{13} &  &  & -2x_{23} &  &  & -10x_{33} &  &  & +12y_3 & \ge & 0\\
- & x_{11}, & x_{12}, & x_{13}, & x_{21}, & x_{22}, & x_{23}, & x_{31}, & x_{32}, & x_{33} &  &  &  & \in & \{0, 1\}\\
+\text{soggetto a} & x_{1,1} & +x_{1,2} & +x_{1,3} &  &  &  &  &  &  &  &  &  & = & 1\\
+ &  &  &  & x_{2,1} & +x_{2,2} & +x_{2,3} &  &  &  &  &  &  & = & 1\\
+ &  &  &  &  &  &  & x_{3,1} & +x_{3,2} & +x_{3,3} &  &  &  & = & 1\\
+ & -6x_{1,1} &  &  & -5x_{2,1} &  &  & -20x_{3,1} &  &  & +25y_1 &  &  & \ge & 0\\
+ &  & -5x_{1,2} &  &  & -10x_{2,2} &  &  & -13x_{3,2} &  &  & +20y_2 &  & \ge & 0\\
+ &  &  & -3x_{1,3} &  &  & -2x_{2,3} &  &  & -10x_{3,3} &  &  & +12y_3 & \ge & 0\\
+ & x_{1,1}, & x_{1,2}, & x_{1,3}, & x_{2,1}, & x_{2,2}, & x_{2,3}, & x_{3,1}, & x_{3,2}, & x_{3,3} &  &  &  & \in & \{0, 1\}\\
  &  &  &  &  &  &  &  &  &  & y_1, & y_2, & y_3 & \in & \{0, 1\}
 \end{array}
 $$
@@ -232,7 +232,7 @@ ma il rilassamento lo spalma sui minuti.
 ottima per il duale. Con $y_m \le 1$ e $x_{jm} \le 1$ il rilassamento con i bound
 vale $z(\text{LP}^+) = 1273/200 = 6{,}365$; con i link disaggregati
 $x_{jm} \le y_m$ sale a $440/67 = 6{,}567$. Ottimo intero $12$: macchine 2 e 3
-accese, $\tilde x_{12} = \tilde x_{23} = \tilde x_{33} = 1$.
+accese, $\tilde x_{1,2} = \tilde x_{2,3} = \tilde x_{3,3} = 1$.
 
 | $UB$ | $LB$ (duale a mano) | $z(\text{LP})$ | $z(\text{LP}^+)$ | $z(\text{MILP})$ | gap euristica |
 |---:|---:|---:|---:|---:|---:|
@@ -292,9 +292,9 @@ quindi il divario.
 |---|---:|---|
 | $\mathit{UB}$ | $12$ | soluzione euristica |
 | $\mathit{LB}$ | $\frac{25}{4}$ | certificato duale costruito a mano |
-| $z(\text{LP})$ | $\frac{25}{4}$ | rilassamento senza i bound |
-| $z(\text{LP}^+)$ | $\frac{1273}{200}$ | rilassamento con i bound |
-| $z(\text{MILP})$ | $12$ | ottimo del MILP |
+| $z(\mathit{LP})$ | $\frac{25}{4}$ | rilassamento senza i bound |
+| $z(\mathit{LP}^+)$ | $\frac{1273}{200}$ | rilassamento con i bound |
+| $z(\mathit{MILP})$ | $12$ | ottimo del MILP |
 
 <!-- tabella-variante: fine -->
 

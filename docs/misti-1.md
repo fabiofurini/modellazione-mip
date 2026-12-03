@@ -311,9 +311,9 @@ la regola più onesta.
 |---|---:|---|
 | $\mathit{UB}$ | $13$ | soluzione euristica |
 | $\mathit{LB}$ | $6$ | certificato duale costruito a mano |
-| $z(\text{LP})$ | $\frac{25}{2}$ | rilassamento senza i bound |
-| $z(\text{LP}^+)$ | $\frac{25}{2}$ | rilassamento con i bound |
-| $z(\text{MILP})$ | $13$ | ottimo del MILP |
+| $z(\mathit{LP})$ | $\frac{25}{2}$ | rilassamento senza i bound |
+| $z(\mathit{LP}^+)$ | $\frac{25}{2}$ | rilassamento con i bound |
+| $z(\mathit{MILP})$ | $13$ | ottimo del MILP |
 
 <!-- tabella-variante: fine -->
 

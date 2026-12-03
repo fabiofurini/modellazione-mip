@@ -361,9 +361,9 @@ muove il problema, e qui è l'euristica a seguirlo.
 |---|---:|---|
 | $\mathit{UB}$ | $24000$ | soluzione euristica |
 | $\mathit{LB}$ | $13500$ | certificato duale costruito a mano |
-| $z(\text{LP})$ | $17490$ | rilassamento senza i bound |
-| $z(\text{LP}^+)$ | $17490$ | rilassamento con i bound |
-| $z(\text{MILP})$ | $19560$ | ottimo del MILP |
+| $z(\mathit{LP})$ | $17490$ | rilassamento senza i bound |
+| $z(\mathit{LP}^+)$ | $17490$ | rilassamento con i bound |
+| $z(\mathit{MILP})$ | $19560$ | ottimo del MILP |
 
 <!-- tabella-variante: fine -->
 

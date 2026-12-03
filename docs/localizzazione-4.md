@@ -103,22 +103,22 @@ Il modello scritto sui dati dell'istanza:
 $$
 \begin{array}{rrrrrrrrrrrrrrrr c l}
 \min &  &  &  &  &  &  &  &  &  & 5y_1 & +6y_2 & +7y_3 & +z_1 & +z_2 & +z_3 &  & \\
-\text{soggetto a} & x_{11} & +x_{12} & +x_{13} &  &  &  &  &  &  &  &  &  &  &  &  & = & 1\\
- &  &  &  & x_{21} & +x_{22} & +x_{23} &  &  &  &  &  &  &  &  &  & = & 1\\
- &  &  &  &  &  &  & x_{31} & +x_{32} & +x_{33} &  &  &  &  &  &  & = & 1\\
- & -x_{11} &  &  & -x_{21} &  &  & -x_{31} &  &  & +2y_1 &  &  &  &  &  & \ge & 0\\
- &  & -x_{12} &  &  & -x_{22} &  &  & -x_{32} &  &  & +2y_2 &  &  &  &  & \ge & 0\\
- &  &  & -x_{13} &  &  & -x_{23} &  &  & -x_{33} &  &  & +2y_3 &  &  &  & \ge & 0\\
- & -5x_{11} &  &  &  &  &  &  &  &  &  &  &  & +z_1 &  &  & \ge & 0\\
- &  & -10x_{12} &  &  &  &  &  &  &  &  &  &  &  & +z_2 &  & \ge & 0\\
- &  &  & -2x_{13} &  &  &  &  &  &  &  &  &  &  &  & +z_3 & \ge & 0\\
- &  &  &  & -5x_{21} &  &  &  &  &  &  &  &  & +z_1 &  &  & \ge & 0\\
- &  &  &  &  & -4x_{22} &  &  &  &  &  &  &  &  & +z_2 &  & \ge & 0\\
- &  &  &  &  &  & -6x_{23} &  &  &  &  &  &  &  &  & +z_3 & \ge & 0\\
- &  &  &  &  &  &  & -5x_{31} &  &  &  &  &  & +z_1 &  &  & \ge & 0\\
- &  &  &  &  &  &  &  & -4x_{32} &  &  &  &  &  & +z_2 &  & \ge & 0\\
- &  &  &  &  &  &  &  &  & -6x_{33} &  &  &  &  &  & +z_3 & \ge & 0\\
- & x_{11}, & x_{12}, & x_{13}, & x_{21}, & x_{22}, & x_{23}, & x_{31}, & x_{32}, & x_{33} &  &  &  &  &  &  & \in & \{0, 1\}\\
+\text{soggetto a} & x_{1,1} & +x_{1,2} & +x_{1,3} &  &  &  &  &  &  &  &  &  &  &  &  & = & 1\\
+ &  &  &  & x_{2,1} & +x_{2,2} & +x_{2,3} &  &  &  &  &  &  &  &  &  & = & 1\\
+ &  &  &  &  &  &  & x_{3,1} & +x_{3,2} & +x_{3,3} &  &  &  &  &  &  & = & 1\\
+ & -x_{1,1} &  &  & -x_{2,1} &  &  & -x_{3,1} &  &  & +2y_1 &  &  &  &  &  & \ge & 0\\
+ &  & -x_{1,2} &  &  & -x_{2,2} &  &  & -x_{3,2} &  &  & +2y_2 &  &  &  &  & \ge & 0\\
+ &  &  & -x_{1,3} &  &  & -x_{2,3} &  &  & -x_{3,3} &  &  & +2y_3 &  &  &  & \ge & 0\\
+ & -5x_{1,1} &  &  &  &  &  &  &  &  &  &  &  & +z_1 &  &  & \ge & 0\\
+ &  & -10x_{1,2} &  &  &  &  &  &  &  &  &  &  &  & +z_2 &  & \ge & 0\\
+ &  &  & -2x_{1,3} &  &  &  &  &  &  &  &  &  &  &  & +z_3 & \ge & 0\\
+ &  &  &  & -5x_{2,1} &  &  &  &  &  &  &  &  & +z_1 &  &  & \ge & 0\\
+ &  &  &  &  & -4x_{2,2} &  &  &  &  &  &  &  &  & +z_2 &  & \ge & 0\\
+ &  &  &  &  &  & -6x_{2,3} &  &  &  &  &  &  &  &  & +z_3 & \ge & 0\\
+ &  &  &  &  &  &  & -5x_{3,1} &  &  &  &  &  & +z_1 &  &  & \ge & 0\\
+ &  &  &  &  &  &  &  & -4x_{3,2} &  &  &  &  &  & +z_2 &  & \ge & 0\\
+ &  &  &  &  &  &  &  &  & -6x_{3,3} &  &  &  &  &  & +z_3 & \ge & 0\\
+ & x_{1,1}, & x_{1,2}, & x_{1,3}, & x_{2,1}, & x_{2,2}, & x_{2,3}, & x_{3,1}, & x_{3,2}, & x_{3,3} &  &  &  &  &  &  & \in & \{0, 1\}\\
  &  &  &  &  &  &  &  &  &  & y_1, & y_2, & y_3 &  &  &  & \in & \{0, 1\}\\
  &  &  &  &  &  &  &  &  &  &  &  &  & z_1, & z_2, & z_3 & \ge & 0
 \end{array}
@@ -165,24 +165,24 @@ Lo stesso duale, scritto sui dati dell'istanza:
 $$
 \begin{array}{rrrrrrrrrrrrrrrr c l}
 \max & \alpha_1 & +\alpha_2 & +\alpha_3 &  &  &  &  &  &  &  &  &  &  &  &  &  & \\
-\text{soggetto a} & \alpha_1 &  &  & -\beta_1 &  &  & -5\gamma_{11} &  &  &  &  &  &  &  &  & \le & 0\\
- & \alpha_1 &  &  &  & -\beta_2 &  &  & -10\gamma_{12} &  &  &  &  &  &  &  & \le & 0\\
- & \alpha_1 &  &  &  &  & -\beta_3 &  &  & -2\gamma_{13} &  &  &  &  &  &  & \le & 0\\
- &  & \alpha_2 &  & -\beta_1 &  &  &  &  &  & -5\gamma_{21} &  &  &  &  &  & \le & 0\\
- &  & \alpha_2 &  &  & -\beta_2 &  &  &  &  &  & -4\gamma_{22} &  &  &  &  & \le & 0\\
- &  & \alpha_2 &  &  &  & -\beta_3 &  &  &  &  &  & -6\gamma_{23} &  &  &  & \le & 0\\
- &  &  & \alpha_3 & -\beta_1 &  &  &  &  &  &  &  &  & -5\gamma_{31} &  &  & \le & 0\\
- &  &  & \alpha_3 &  & -\beta_2 &  &  &  &  &  &  &  &  & -4\gamma_{32} &  & \le & 0\\
- &  &  & \alpha_3 &  &  & -\beta_3 &  &  &  &  &  &  &  &  & -6\gamma_{33} & \le & 0\\
+\text{soggetto a} & \alpha_1 &  &  & -\beta_1 &  &  & -5\gamma_{1,1} &  &  &  &  &  &  &  &  & \le & 0\\
+ & \alpha_1 &  &  &  & -\beta_2 &  &  & -10\gamma_{1,2} &  &  &  &  &  &  &  & \le & 0\\
+ & \alpha_1 &  &  &  &  & -\beta_3 &  &  & -2\gamma_{1,3} &  &  &  &  &  &  & \le & 0\\
+ &  & \alpha_2 &  & -\beta_1 &  &  &  &  &  & -5\gamma_{2,1} &  &  &  &  &  & \le & 0\\
+ &  & \alpha_2 &  &  & -\beta_2 &  &  &  &  &  & -4\gamma_{2,2} &  &  &  &  & \le & 0\\
+ &  & \alpha_2 &  &  &  & -\beta_3 &  &  &  &  &  & -6\gamma_{2,3} &  &  &  & \le & 0\\
+ &  &  & \alpha_3 & -\beta_1 &  &  &  &  &  &  &  &  & -5\gamma_{3,1} &  &  & \le & 0\\
+ &  &  & \alpha_3 &  & -\beta_2 &  &  &  &  &  &  &  &  & -4\gamma_{3,2} &  & \le & 0\\
+ &  &  & \alpha_3 &  &  & -\beta_3 &  &  &  &  &  &  &  &  & -6\gamma_{3,3} & \le & 0\\
  &  &  &  & 2\beta_1 &  &  &  &  &  &  &  &  &  &  &  & \le & 5\\
  &  &  &  &  & 2\beta_2 &  &  &  &  &  &  &  &  &  &  & \le & 6\\
  &  &  &  &  &  & 2\beta_3 &  &  &  &  &  &  &  &  &  & \le & 7\\
- &  &  &  &  &  &  & \gamma_{11} &  &  & +\gamma_{21} &  &  & +\gamma_{31} &  &  & \le & 1\\
- &  &  &  &  &  &  &  & \gamma_{12} &  &  & +\gamma_{22} &  &  & +\gamma_{32} &  & \le & 1\\
- &  &  &  &  &  &  &  &  & \gamma_{13} &  &  & +\gamma_{23} &  &  & +\gamma_{33} & \le & 1\\
+ &  &  &  &  &  &  & \gamma_{1,1} &  &  & +\gamma_{2,1} &  &  & +\gamma_{3,1} &  &  & \le & 1\\
+ &  &  &  &  &  &  &  & \gamma_{1,2} &  &  & +\gamma_{2,2} &  &  & +\gamma_{3,2} &  & \le & 1\\
+ &  &  &  &  &  &  &  &  & \gamma_{1,3} &  &  & +\gamma_{2,3} &  &  & +\gamma_{3,3} & \le & 1\\
  & \alpha_1, & \alpha_2, & \alpha_3 &  &  &  &  &  &  &  &  &  &  &  &  & \gtreqless & 0\\
  &  &  &  & \beta_1, & \beta_2, & \beta_3 &  &  &  &  &  &  &  &  &  & \ge & 0\\
- &  &  &  &  &  &  & \gamma_{11}, & \gamma_{12}, & \gamma_{13}, & \gamma_{21}, & \gamma_{22}, & \gamma_{23}, & \gamma_{31}, & \gamma_{32}, & \gamma_{33} & \ge & 0
+ &  &  &  &  &  &  & \gamma_{1,1}, & \gamma_{1,2}, & \gamma_{1,3}, & \gamma_{2,1}, & \gamma_{2,2}, & \gamma_{2,3}, & \gamma_{3,1}, & \gamma_{3,2}, & \gamma_{3,3} & \ge & 0
 \end{array}
 $$
 
@@ -243,11 +243,11 @@ Il terminale 1 non può essere connesso all'hub 2 (un vincolo di sicurezza).
 Si fissa la variabile a zero con il vincolo lineare
 
 $$
-x_{12} = 0
+x_{1,2} = 0
 $$
 
 (un vincolo lineare). Sull'istanza l'ottimo del problema 8.4 non usa già
-$x_{12}$ (il terminale 1 è connesso all'hub 3), quindi il vincolo aggiuntivo
+$x_{1,2}$ (il terminale 1 è connesso all'hub 3), quindi il vincolo aggiuntivo
 non è vincolante e l'ottimo resta $19$.
 
 Vietare una connessione significa togliere una colonna dal primale, quindi
@@ -263,9 +263,9 @@ certificato, invece di lasciarlo fermo.
 |---|---:|---|
 | $\mathit{UB}$ | $20$ | soluzione euristica |
 | $\mathit{LB}$ | $\frac{21}{2}$ | certificato duale costruito a mano |
-| $z(\text{LP})$ | $\frac{25}{2}$ | rilassamento senza i bound |
-| $z(\text{LP}^+)$ | $\frac{79}{6}$ | rilassamento con i bound |
-| $z(\text{MILP})$ | $19$ | ottimo del MILP |
+| $z(\mathit{LP})$ | $\frac{25}{2}$ | rilassamento senza i bound |
+| $z(\mathit{LP}^+)$ | $\frac{79}{6}$ | rilassamento con i bound |
+| $z(\mathit{MILP})$ | $19$ | ottimo del MILP |
 
 <!-- tabella-variante: fine -->
 

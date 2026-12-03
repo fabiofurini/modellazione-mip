@@ -263,9 +263,9 @@ conosce senza risolvere il MILP.
 |---|---:|---|
 | $\mathit{UB}$ | $12$ | certificato duale costruito a mano |
 | $\mathit{LB}$ | $12$ | soluzione euristica |
-| $z(\text{LP})$ | $12$ | rilassamento senza i bound |
-| $z(\text{LP}^+)$ | $12$ | rilassamento con i bound |
-| $z(\text{MILP})$ | $12$ | ottimo del MILP |
+| $z(\mathit{LP})$ | $12$ | rilassamento senza i bound |
+| $z(\mathit{LP}^+)$ | $12$ | rilassamento con i bound |
+| $z(\mathit{MILP})$ | $12$ | ottimo del MILP |
 
 <!-- tabella-variante: fine -->
 

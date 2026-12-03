@@ -119,19 +119,19 @@ Il modello scritto sui dati dell'istanza:
 
 $$
 \begin{array}{rrrrrrrrr c l}
-\max & x_{11} & +x_{12} & +x_{21} & +x_{22} & +y_{11} & +y_{12} & +y_{21} & +y_{22} &  & \\
-\text{soggetto a} & x_{11} & +x_{12} &  &  &  &  &  &  & \le & 8\\
- &  &  & x_{21} & +x_{22} &  &  &  &  & \le & 10\\
- &  &  &  &  & y_{11} & +y_{12} &  &  & \le & 4\\
- &  &  &  &  &  &  & y_{21} & +y_{22} & \le & 12\\
- & x_{11} &  & +x_{21} &  & +y_{11} &  & +y_{21} &  & \le & 15\\
- &  & x_{12} &  & +x_{22} &  & +y_{12} &  & +y_{22} & \le & 8\\
- & x_{11} &  & +x_{21} &  & -y_{11} &  & -y_{21} &  & \ge & 0\\
- &  & x_{12} &  & +x_{22} &  & -y_{12} &  & -y_{22} & \ge & 0\\
- & x_{11} &  & -x_{21} &  & +y_{11} &  & -y_{21} &  & \ge & 0\\
- &  & x_{12} &  & -x_{22} &  & +y_{12} &  & -y_{22} & \ge & 0\\
- & x_{11}, & x_{12}, & x_{21}, & x_{22} &  &  &  &  & \in & \Z_{\ge 0}\\
- &  &  &  &  & y_{11}, & y_{12}, & y_{21}, & y_{22} & \in & \Z_{\ge 0}
+\max & x_{1,1} & +x_{1,2} & +x_{2,1} & +x_{2,2} & +y_{1,1} & +y_{1,2} & +y_{2,1} & +y_{2,2} &  & \\
+\text{soggetto a} & x_{1,1} & +x_{1,2} &  &  &  &  &  &  & \le & 8\\
+ &  &  & x_{2,1} & +x_{2,2} &  &  &  &  & \le & 10\\
+ &  &  &  &  & y_{1,1} & +y_{1,2} &  &  & \le & 4\\
+ &  &  &  &  &  &  & y_{2,1} & +y_{2,2} & \le & 12\\
+ & x_{1,1} &  & +x_{2,1} &  & +y_{1,1} &  & +y_{2,1} &  & \le & 15\\
+ &  & x_{1,2} &  & +x_{2,2} &  & +y_{1,2} &  & +y_{2,2} & \le & 8\\
+ & x_{1,1} &  & +x_{2,1} &  & -y_{1,1} &  & -y_{2,1} &  & \ge & 0\\
+ &  & x_{1,2} &  & +x_{2,2} &  & -y_{1,2} &  & -y_{2,2} & \ge & 0\\
+ & x_{1,1} &  & -x_{2,1} &  & +y_{1,1} &  & -y_{2,1} &  & \ge & 0\\
+ &  & x_{1,2} &  & -x_{2,2} &  & +y_{1,2} &  & -y_{2,2} & \ge & 0\\
+ & x_{1,1}, & x_{1,2}, & x_{2,1}, & x_{2,2} &  &  &  &  & \in & \Z_{\ge 0}\\
+ &  &  &  &  & y_{1,1}, & y_{1,2}, & y_{2,1}, & y_{2,2} & \in & \Z_{\ge 0}
 \end{array}
 $$
 
@@ -189,19 +189,19 @@ Lo stesso duale, scritto sui dati dell'istanza:
 $$
 \begin{array}{rrrrrrrrrrr c l}
 \min & 8\alpha_1 & +10\alpha_2 & +4\beta_1 & +12\beta_2 & +15\gamma_1 & +8\gamma_2 &  &  &  &  &  & \\
-\text{soggetto a} & \alpha_1 &  &  &  & +\gamma_1 &  & -\delta_1 &  & -\varepsilon_{21} &  & \ge & 1\\
- &  &  & \beta_1 &  & +\gamma_1 &  & +\delta_1 &  & -\varepsilon_{21} &  & \ge & 1\\
- & \alpha_1 &  &  &  &  & +\gamma_2 &  & -\delta_2 &  & -\varepsilon_{22} & \ge & 1\\
- &  &  & \beta_1 &  &  & +\gamma_2 &  & +\delta_2 &  & -\varepsilon_{22} & \ge & 1\\
- &  & \alpha_2 &  &  & +\gamma_1 &  & -\delta_1 &  & +\varepsilon_{21} &  & \ge & 1\\
- &  &  &  & \beta_2 & +\gamma_1 &  & +\delta_1 &  & +\varepsilon_{21} &  & \ge & 1\\
- &  & \alpha_2 &  &  &  & +\gamma_2 &  & -\delta_2 &  & +\varepsilon_{22} & \ge & 1\\
- &  &  &  & \beta_2 &  & +\gamma_2 &  & +\delta_2 &  & +\varepsilon_{22} & \ge & 1\\
+\text{soggetto a} & \alpha_1 &  &  &  & +\gamma_1 &  & -\delta_1 &  & -\varepsilon_{2,1} &  & \ge & 1\\
+ &  &  & \beta_1 &  & +\gamma_1 &  & +\delta_1 &  & -\varepsilon_{2,1} &  & \ge & 1\\
+ & \alpha_1 &  &  &  &  & +\gamma_2 &  & -\delta_2 &  & -\varepsilon_{2,2} & \ge & 1\\
+ &  &  & \beta_1 &  &  & +\gamma_2 &  & +\delta_2 &  & -\varepsilon_{2,2} & \ge & 1\\
+ &  & \alpha_2 &  &  & +\gamma_1 &  & -\delta_1 &  & +\varepsilon_{2,1} &  & \ge & 1\\
+ &  &  &  & \beta_2 & +\gamma_1 &  & +\delta_1 &  & +\varepsilon_{2,1} &  & \ge & 1\\
+ &  & \alpha_2 &  &  &  & +\gamma_2 &  & -\delta_2 &  & +\varepsilon_{2,2} & \ge & 1\\
+ &  &  &  & \beta_2 &  & +\gamma_2 &  & +\delta_2 &  & +\varepsilon_{2,2} & \ge & 1\\
  & \alpha_1, & \alpha_2 &  &  &  &  &  &  &  &  & \ge & 0\\
  &  &  & \beta_1, & \beta_2 &  &  &  &  &  &  & \ge & 0\\
  &  &  &  &  & \gamma_1, & \gamma_2 &  &  &  &  & \ge & 0\\
  &  &  &  &  &  &  & \delta_1, & \delta_2 &  &  & \ge & 0\\
- &  &  &  &  &  &  &  &  & \varepsilon_{21}, & \varepsilon_{22} & \ge & 0
+ &  &  &  &  &  &  &  &  & \varepsilon_{2,1}, & \varepsilon_{2,2} & \ge & 0
 \end{array}
 $$
 
@@ -315,9 +315,9 @@ a $20$, l'ottimo è $24$.
 |---|---:|---|
 | $\mathit{UB}$ | $28$ | certificato duale costruito a mano |
 | $\mathit{LB}$ | $20$ | soluzione euristica |
-| $z(\text{LP})$ | $24$ | rilassamento senza i bound |
-| $z(\text{LP}^+)$ | $24$ | rilassamento con i bound |
-| $z(\text{MILP})$ | $24$ | ottimo del MILP |
+| $z(\mathit{LP})$ | $24$ | rilassamento senza i bound |
+| $z(\mathit{LP}^+)$ | $24$ | rilassamento con i bound |
+| $z(\mathit{MILP})$ | $24$ | ottimo del MILP |
 
 <!-- tabella-variante: fine -->
 

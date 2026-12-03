@@ -291,9 +291,9 @@ era $2$: legare due filiali alza il bound.
 |---|---:|---|
 | $\mathit{UB}$ | $6$ | soluzione euristica |
 | $\mathit{LB}$ | $4$ | squilibrio minimo con le filiali 1 e 2 legate |
-| $z(\text{LP})$ | $0$ | rilassamento senza i bound |
-| $z(\text{LP}^+)$ | $0$ | rilassamento con i bound |
-| $z(\text{MILP})$ | $6$ | ottimo del MILP |
+| $z(\mathit{LP})$ | $0$ | rilassamento senza i bound |
+| $z(\mathit{LP}^+)$ | $0$ | rilassamento con i bound |
+| $z(\mathit{MILP})$ | $6$ | ottimo del MILP |
 
 <!-- tabella-variante: fine -->
 

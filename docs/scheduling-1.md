@@ -119,14 +119,14 @@ Il modello scritto sui dati dell'istanza:
 
 $$
 \begin{array}{rrrrrrrrrr c l}
-\min & 5x_{11} & +10x_{12} & +2x_{13} & +5x_{21} & +4x_{22} & +6x_{23} & +5x_{31} & +4x_{32} & +6x_{33} &  & \\
-\text{soggetto a} & x_{11} & +x_{12} & +x_{13} &  &  &  &  &  &  & = & 1\\
- &  &  &  & x_{21} & +x_{22} & +x_{23} &  &  &  & = & 1\\
- &  &  &  &  &  &  & x_{31} & +x_{32} & +x_{33} & = & 1\\
- & 2x_{11} &  &  & +3x_{21} &  &  & +4x_{31} &  &  & \le & 5\\
- &  & x_{12} &  &  & +4x_{22} &  &  & +5x_{32} &  & \le & 6\\
- &  &  & 3x_{13} &  &  & +2x_{23} &  &  & +3x_{33} & \le & 7\\
- & x_{11}, & x_{12}, & x_{13}, & x_{21}, & x_{22}, & x_{23}, & x_{31}, & x_{32}, & x_{33} & \in & \{0, 1\}
+\min & 5x_{1,1} & +10x_{1,2} & +2x_{1,3} & +5x_{2,1} & +4x_{2,2} & +6x_{2,3} & +5x_{3,1} & +4x_{3,2} & +6x_{3,3} &  & \\
+\text{soggetto a} & x_{1,1} & +x_{1,2} & +x_{1,3} &  &  &  &  &  &  & = & 1\\
+ &  &  &  & x_{2,1} & +x_{2,2} & +x_{2,3} &  &  &  & = & 1\\
+ &  &  &  &  &  &  & x_{3,1} & +x_{3,2} & +x_{3,3} & = & 1\\
+ & 2x_{1,1} &  &  & +3x_{2,1} &  &  & +4x_{3,1} &  &  & \le & 5\\
+ &  & x_{1,2} &  &  & +4x_{2,2} &  &  & +5x_{3,2} &  & \le & 6\\
+ &  &  & 3x_{1,3} &  &  & +2x_{2,3} &  &  & +3x_{3,3} & \le & 7\\
+ & x_{1,1}, & x_{1,2}, & x_{1,3}, & x_{2,1}, & x_{2,2}, & x_{2,3}, & x_{3,1}, & x_{3,2}, & x_{3,3} & \in & \{0, 1\}
 \end{array}
 $$
 
@@ -164,9 +164,9 @@ Esecuzione sull'istanza (output dello script):
   fra le altre, costi $5$ e $6$: il minimo è la macchina 1, quindi $x[3][1] = 1$
   e $ra[1] = 5 - 4 = 1$.
 
-Soluzione $\bar x_{13} = \bar x_{22} = \bar x_{31} = 1$, valore $2 + 4 + 5 = 11$:
+Soluzione $\bar x_{1,3} = \bar x_{2,2} = \bar x_{3,1} = 1$, valore $2 + 4 + 5 = 11$:
 $\mathit{UB} = 11$, cioè $z(\text{MILP}) \le 11$. Next-fit e first-fit trovano
-entrambe $x_{11} = x_{21} = x_{32} = 1$, di valore $14$.
+entrambe $x_{1,1} = x_{2,1} = x_{3,2} = 1$, di valore $14$.
 
 ## Rilassamento LP e duale: il bound duale
 
@@ -236,7 +236,7 @@ migliorarlo, con $\pi_m < 0$ dove la disponibilità è stretta.
 **Quello che dice il solver.** $z(\text{LP}) = 53/5 = 10{,}6$ (uguale
 all'ottimo del duale: dualità forte), con duali $\tilde\mu = (2,\ 4{,}8,\ 5)$ e
 $\tilde\pi = (0,\ -0{,}2,\ 0)$: la macchina 2 è la risorsa stretta. L'ottimo
-intero è $z(\text{MILP}) = 11$ con $\tilde x_{13} = \tilde x_{22} = \tilde x_{31} = 1$:
+intero è $z(\text{MILP}) = 11$ con $\tilde x_{1,3} = \tilde x_{2,2} = \tilde x_{3,1} = 1$:
 il best-fit aveva trovato l'ottimo, ma solo il solver lo certifica — il bound
 duale si fermava a $10$ (e poiché i costi sono interi, $\lceil 53/5 \rceil = 11$
 chiude il gap).
@@ -296,9 +296,9 @@ solver.
 |---|---:|---|
 | $\mathit{UB}$ | $12$ | soluzione euristica |
 | $\mathit{LB}$ | $12$ | certificato duale costruito a mano |
-| $z(\text{LP})$ | $12$ | rilassamento senza i bound |
-| $z(\text{LP}^+)$ | $12$ | rilassamento con i bound |
-| $z(\text{MILP})$ | $12$ | ottimo del MILP |
+| $z(\mathit{LP})$ | $12$ | rilassamento senza i bound |
+| $z(\mathit{LP}^+)$ | $12$ | rilassamento con i bound |
+| $z(\mathit{MILP})$ | $12$ | ottimo del MILP |
 
 <!-- tabella-variante: fine -->
 
